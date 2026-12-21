@@ -11,6 +11,38 @@
     <p id="count"> 0 messages!</p>
     <p id="hint" hidden>tap the tree where you want your gift to be placed!</p>
 
+    <dialog id="writeBox">
+    <form id="form">
+        <h2>Send a gift</h2>
+
+        <p>Pick a gift:</p>
+        <div id="picker">
+            <label><input type="radio" name="gift" value="gift1.png" checked><img src="images/gift1.png" alt="Gift 1"></label>
+            <label><input type="radio" name="gift" value="gift2.png"><img src="images/gift2.png" alt="Gift 2"></label>
+            <label><input type="radio" name="gift" value="gift3.png"><img src="images/gift3.png" alt="Gift 3"></label>
+
+            <label for="nameInput">Your name:</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+ 
+            <label for="messageInput">Your message:</label>
+            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+        </div>
+
+          <p class="note">Every visiter can read your message!</p>
+
+        <button type="submit">Hang gift on tree </button>
+        <button type="button" id="formCancel" class="outline">cancel</button>
+ 
+    </form>
+    </dialog>
+
+    <dialog id="readBox">
+    <img id="readGift" alt="" width="80">
+    <p id="readMessage"></p>
+    <p id="readName" class="note"></p>
+    <button id="closeButton" class="outline">close</button>
+    </dialog>
+
     <div id="tree">
         <img id="treeImage" src="images/tree.png" alt="Christmas tree">
     </div>
@@ -24,5 +56,9 @@
         </h3>
     </footer>
     
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
