@@ -1,0 +1,99 @@
+body {
+    background-color: brown;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:white;
+    text-align:center;
+    font-size: min(18px);
+    padding: 16px;
+    min-height: 100vh;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    color:white;
+    font-size: 50px;
+    text-align: center;
+
+}
+
+#count {
+    color:white;
+    font-size: 20px;
+    text-align: center;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 400px;
+    max-width: 80vw;
+    height: auto;
+
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#treeImage:hover {
+    transform: scale(1.04); 
+
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+#hangButton {
+    background-image: url("images/candyCane.png");
+    color: #000000;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    padding: 20px 40px;
+    border-radius: 10px;
+
+    margin-top: 20px;
+
+     text-shadow: 
+    0 0 4px #ffffff,
+    0 0 8px #ffffff,
+    1px 1px 0 #ffffff,
+   -1px -1px 0 #ffffff;
+
+   transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#hangButton:hover {
+    border-color: #f31111;
+    box-shadow: 0 0 18px #f31111;
+    transform: scale(1.04); 
+
+}
+
+footer {
+    color:aliceblue;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 50px;
+}
