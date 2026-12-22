@@ -9,6 +9,7 @@ This site is a simpler version of the site Colormytree and lets the user leave t
 It was created using the Day 7 guide for Advent, and I used HTML, CSS, and JavaScript
 
 ### How to use
-1.  Click on   "LEAVE US A GIFT"
-2.  Select where you want your gift in the highlighted yellow area
-3.  Fill in your gift of choice, name, and text, and click hang on tree!
+1. Go to https://ibrahimyounes890.github.io/tree-site/
+2.  Click on   "LEAVE US A GIFT"
+3.  Select where you want your gift in the highlighted yellow area
+4.  Fill in your gift of choice, name, and text, and click hang on tree!
